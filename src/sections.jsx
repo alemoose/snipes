@@ -246,7 +246,7 @@ export function Services() {
       icon: "Emergency",
       title: "Emergency plumbing",
       desc: "Burst pipe, no hot water, sewage backup. Call the line and someone will work on getting to you.",
-      tag: "24/7 call",
+      tag: "Quick service",
       emerg: true,
     },
     {

@@ -184,7 +184,7 @@ function TrustStrip() {
 // ---------- Services ----------
 function Services() {
   const services = [
-    { num: "01", icon: "Emergency", title: "Emergency plumbing", desc: "Burst pipe, no hot water, sewage backup. Call the line and someone will work on getting to you.", tag: "24/7 call", emerg: true },
+    { num: "01", icon: "Emergency", title: "Emergency plumbing", desc: "Burst pipe, no hot water, sewage backup. Call the line and someone will work on getting to you.", tag: "Quick service", emerg: true },
     { num: "02", icon: "Drain",    title: "Drain cleaning", desc: "Clogged kitchen, bathroom, or main line, cleared and tested before we leave." },
     { num: "03", icon: "Jet",      title: "Sewer jetting", desc: "High-pressure water cleaning for tough sewer-line blockages and grease buildup." },
     { num: "04", icon: "Camera",   title: "Camera inspections", desc: "Video pipe inspection to find the actual problem instead of guessing where to dig." },
